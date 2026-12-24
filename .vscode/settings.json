@@ -1,0 +1,6 @@
+{
+  "java.project.sourcePaths": ["src", "test/java"],
+  "java.project.referencedLibraries": [
+    "lib/**/*.jar"
+  ]
+}
