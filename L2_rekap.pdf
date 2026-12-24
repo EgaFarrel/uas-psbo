@@ -1,0 +1,46 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [4 0 R ] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+endobj
+5 0 obj
+<< /Length 705 >>
+stream
+BT /F1 10 Tf 14 TL 50 800 Td
+(REKAP PENYEWAAN - RENTAL KAMERA) Tj T*
+(Periode 2026-12-01 s.d. 2026-12-24) Tj T*
+() Tj T*
+(Kode  Nama                   Trx  Unit       Sewa     Denda) Tj T*
+(AK01  Lensa 50mm               2     2     240000     20000) Tj T*
+(AK02  Tripod                   1     2     350000         0) Tj T*
+(AK03  Memory Card 64GB         1     1      45000     10000) Tj T*
+(KM01  Canon EOS 200D           2     2     900000    100000) Tj T*
+(KM02  Sony A6000               1     1    1225000         0) Tj T*
+(KM03  Nikon D3500              1     1     420000     50000) Tj T*
+() Tj T*
+(Total sewa \(sebelum diskon\) : Rp3180000) Tj T*
+(Total denda                 : Rp180000) Tj T*
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000116 00000 n 
+0000000184 00000 n 
+0000000310 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1066
+%%EOF

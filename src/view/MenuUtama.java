@@ -19,14 +19,16 @@ public class MenuUtama extends JFrame {
         JButton btnPenyewa = tombol("Data Penyewa", 30, 60);
         JButton btnAlat = tombol("Data Perlengkapan", 270, 60);
         JButton btnSewa = tombol("Penyewaan & Pengembalian", 510, 60);
-        tombol("Bukti Penyewaan", 30, 150).setEnabled(false);            // Hari 5
-        tombol("Rekap Periode", 270, 150).setEnabled(false);             // Hari 5
+        JButton btnBukti = tombol("Bukti Penyewaan", 30, 150);
+        JButton btnRekap = tombol("Rekap Periode", 270, 150);
         JButton btnLogout = tombol("Logout", 510, 150);
         tambah(new JLabel(statusDatabase()), 20, 250, 700, 28);
 
         btnPenyewa.addActionListener(e -> new PenyewaForm().setVisible(true));
         btnAlat.addActionListener(e -> new PerlengkapanForm().setVisible(true));
         btnSewa.addActionListener(e -> new PenyewaanForm(petugas).setVisible(true));
+        btnBukti.addActionListener(e -> new LaporanForm(false).setVisible(true));
+        btnRekap.addActionListener(e -> new LaporanForm(true).setVisible(true));
         btnLogout.addActionListener(e -> {
             for (var w : java.awt.Window.getWindows()) w.dispose(); // tutup juga form data yang masih terbuka
             new LoginForm().setVisible(true);

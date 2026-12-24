@@ -1,0 +1,49 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [4 0 R ] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+endobj
+5 0 obj
+<< /Length 606 >>
+stream
+BT /F1 10 Tf 14 TL 50 800 Td
+(BUKTI PENYEWAAN - RENTAL KAMERA) Tj T*
+() Tj T*
+(No. Sewa    : S001) Tj T*
+(Penyewa     : Farrel Ega Laksana \(MAHASISWA\)) Tj T*
+(Petugas     : Administrator) Tj T*
+(Tanggal     : 2026-12-10) Tj T*
+(Jatuh tempo : 2026-12-13) Tj T*
+(Status      : KEMBALI) Tj T*
+() Tj T*
+(Alat                    Jml   Tarif/hr   Subtotal) Tj T*
+(Canon EOS 200D            1     150000     450000) Tj T*
+(Lensa 50mm                1      40000     120000) Tj T*
+() Tj T*
+(Total sebelum diskon : Rp570000) Tj T*
+(Total sewa           : Rp513000) Tj T*
+(Denda                : Rp120000) Tj T*
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000116 00000 n 
+0000000184 00000 n 
+0000000310 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+967
+%%EOF
