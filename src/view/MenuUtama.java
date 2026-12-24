@@ -17,7 +17,7 @@ public class MenuUtama extends JFrame {
 
         tambah(new JLabel("Selamat datang, " + petugas.getNama()), 20, 15, 500, 28);
         JButton btnPenyewa = tombol("Data Penyewa", 30, 60);
-        tombol("Data Perlengkapan", 270, 60).setEnabled(false);          // Hari 3
+        JButton btnAlat = tombol("Data Perlengkapan", 270, 60);
         tombol("Penyewaan & Pengembalian", 510, 60).setEnabled(false);   // Hari 4
         tombol("Bukti Penyewaan", 30, 150).setEnabled(false);            // Hari 5
         tombol("Rekap Periode", 270, 150).setEnabled(false);             // Hari 5
@@ -25,6 +25,7 @@ public class MenuUtama extends JFrame {
         tambah(new JLabel(statusDatabase()), 20, 250, 700, 28);
 
         btnPenyewa.addActionListener(e -> new PenyewaForm().setVisible(true));
+        btnAlat.addActionListener(e -> new PerlengkapanForm().setVisible(true));
         btnLogout.addActionListener(e -> {
             for (var w : java.awt.Window.getWindows()) w.dispose(); // tutup juga form data yang masih terbuka
             new LoginForm().setVisible(true);
